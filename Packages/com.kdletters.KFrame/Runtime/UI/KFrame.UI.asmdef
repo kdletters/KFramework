@@ -1,0 +1,16 @@
+{
+    "name": "KFrame.UI",
+    "rootNamespace": "KFrame",
+    "references": [
+        "GUID:ad5bf106ae7f11f41a18de7f6fdbc61c"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
